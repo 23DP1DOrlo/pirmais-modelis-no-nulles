@@ -2,9 +2,15 @@
 
 Pēc 11 baltvīna mērījumiem mēģināju paredzēt, vai degustācijā vīns saņems vismaz 6 punktus no 10. [Rezultāti un kļūdas piemērs](rezultati.md)
 
+## Ja Docker vēl nav instalēts
+
+1. Lejupielādējiet Docker Desktop savai sistēmai un sekojiet instalēšanas norādēm ([Windows](https://docs.docker.com/desktop/setup/install/windows-install/), [macOS](https://docs.docker.com/desktop/setup/install/mac-install/) vai [Linux](https://docs.docker.com/desktop/setup/install/linux/)).
+2. Atveriet Docker Desktop un pagaidiet, līdz tas sāk darboties.
+3. Terminālī ievadiet `docker version`. Ja redzat versijas numuru gan pie `Client`, gan pie `Server`, viss ir gatavs.
+
 ## Kā palaist ar Docker
 
-Palaidiet [Docker Desktop](https://docs.docker.com/desktop/) un atveriet termināli mapē, kur atrodas `Dockerfile`. Pirmajā reizē vajadzīgs internets, lai Docker lejupielādētu Python un bibliotēkas.
+Kad Docker darbojas, atveriet termināli mapē, kur atrodas `Dockerfile`, un izpildiet abas komandas. Pirmajā reizē vajadzīgs internets, lai Docker lejupielādētu Python un bibliotēkas.
 
 ```sh
 docker build -t pirmais-modelis .
