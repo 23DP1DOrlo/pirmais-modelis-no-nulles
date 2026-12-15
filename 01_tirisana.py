@@ -22,7 +22,7 @@ def main():
     score = numeric["quality"]
     valid = numeric[score.between(0, 10) & (score % 1 == 0)]
 
-    # No identiskiem mērījumiem ar identisku vērtējumu atstāju pirmo ierakstu, jo datiem nav paraugu ID.
+    # No pilniem dublikātiem (piemēram, 5. un 6. rindas) atstāju pirmo, lai kopijas nenonāktu gan treniņā, gan testā.
     clean = valid.drop_duplicates().copy()
 
     # Saglabāju CSV rindas numuru, skaitot galveni kā 1. rindu, lai varētu atrast kļūdaini prognozēto ierakstu.
