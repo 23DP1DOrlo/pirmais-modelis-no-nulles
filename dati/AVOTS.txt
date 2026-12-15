@@ -1,0 +1,10 @@
+Datu kopa: Wine Quality (baltā Vinho Verde apakškopa)
+Autori: Paulo Cortez, A. Cerdeira, F. Almeida, T. Matos un J. Reis (2009).
+Publicētājs: UCI Machine Learning Repository
+Apraksts: https://archive.ics.uci.edu/dataset/186/wine+quality
+DOI: https://doi.org/10.24432/C56S3T
+Oriģinālais CSV: https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-white.csv
+Lejupielādes datums: 2026-12-15
+Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Oriģinālā faila SHA-256: 76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836
+Failā winequality-white.csv izmaiņu nav; apstrādātie dati tiek saglabāti atsevišķi failā tirs.csv.
