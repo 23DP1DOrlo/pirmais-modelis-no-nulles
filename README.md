@@ -21,12 +21,16 @@ Programma izveidos `tirs.csv`, apmācīs modeli un parādīs rezultātus termin�
 
 ## Ar Python 3.13 bez Docker
 
-Izmantoju `pandas` datu tīrīšanai un `scikit-learn` modeļa apmācībai. Visas versijas ir failā [requirements.txt](requirements.txt).
+Instalējiet [Python 3.13](https://www.python.org/downloads/windows/). Atveriet PowerShell projekta mapē, kur atrodas `requirements.txt`, un izpildiet komandas secīgi:
 
-```sh
-python -m pip install -r requirements.txt
-python 01_tirisana.py
-python 02_modelis.py
+```powershell
+py -3.13 --version
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe 01_tirisana.py
+.\.venv\Scripts\python.exe 02_modelis.py
 ```
 
-Ja datorā Python palaiž ar `python3` vai `py`, lietojiet šo komandu `python` vietā.
+Ja pirmā komanda rāda `No suitable Python runtime found`, instalējiet Python 3.13, atveriet jaunu PowerShell logu un atkārtojiet pārbaudi.
+
+Ja izmantojat VS Code pogu **Run**, atveriet **Python: Select Interpreter** un izvēlieties `.venv\Scripts\python.exe`.
